@@ -2,6 +2,8 @@
 
 ![MakanAgent SG banner](docs/banner.png)
 
+Live: https://mohammadharrisbin.github.io/makan-agent/
+
 Chat your craving and get Singapore dining picks, grounded in Qloo Taste AI. Built for the Qloo Agentic Hackathon.
 
 ## What it does
